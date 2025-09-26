@@ -1,0 +1,199 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(./images/room.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #444;
+    letter-spacing: 4px;
+}
+/* Light theme is already defined by your existing CSS */
+
+/* Dark theme overrides */
+body.dark-mode {
+    background-image: url(./images/room.webp);               /* remove background image if you like */
+    background-color: #757272;
+    color: #0bdaad;
+}
+
+body.dark-mode #wrapper {
+    background-color: #333;
+    border-color: #666;
+}
+
+body.dark-mode #page-banner {
+    background-color: #444;
+    color: #fff;
+}
+
+body.dark-mode .edit,
+body.dark-mode .delete {
+    background-color: #555;
+}
+
+body.dark-mode .edit:hover,
+body.dark-mode .delete:hover {
+    background-color: #777;
+}
+
+/* Navbar styles */
+#navbar {
+  background-color: #df5b3f;
+  padding: 10px 20px;
+  
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  padding: 5px 10px;
+}
+
+.nav-links a:hover {
+  background-color: #c14a2f;
+  border-radius: 4px;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 35px;
+  left: 0;
+  background-color: #df5b3f;
+  list-style: none;
+  padding: 5px 0;
+  border-radius: 4px;
+  min-width: 100px;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 5px 10px;
+  color: #fff;
+}
+
+.dropdown-menu li a:hover {
+  background-color: #c14a2f;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+#wrapper{
+    background-color: #eee;
+    max-width: 960px;
+    margin: 40px auto;
+    border-radius: 6px;
+    padding:20px;
+    border: 3px solid #444;
+}
+
+#page-banner{
+    background-color: #3fdfc4;
+    padding: 10px 0;
+    text-align: center;
+    color: #fff;
+}
+
+#movie-list, #add-movie{
+    margin: 30px;
+}
+
+#movie-list ul{
+    list-style: none;
+}
+#movie-list ul li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+#movie-list ul li:hover{
+   border-left: #a159e0 2px solid;
+   background: #eeeced;
+}
+.edit{
+    background-color: #0e0c0c;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    ;
+    
+
+    
+}
+
+#movie-list ul li.edit {
+margin-right: 15px;
+}
+#movie-list ul li.delete {
+margin-left: 30px;
+}
+.edit:hover {
+    background: rgb(9, 201, 185);
+}
+
+.delete{
+    background-color: #080707;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.delete:hover {
+    background: rgb(9, 201, 185);
+    
+}
+
+#add-movie{
+    width: 400px;
+    margin: 0 auto;
+}
+
+#add-movie input{
+    margin: 20px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    width: 300px;
+    border-radius: 4px;
+}
+
+#add-movie button{
+    background: #0bdaad;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#add-movie button:hover {
+    background: darkgreen;
+}
+

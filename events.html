@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  >
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      background-color: #df5b3f;
+      color: white;
+      padding: 20px 0;
+      margin: 0;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin: 20px;
+      text-decoration: none;
+      background-color: #df5b3f;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .back-btn:hover {
+      background-color: #c14a2f;
+    }
+
+    .menu-container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 40px 20px;
+      flex-wrap: wrap;
+    }
+
+    .menu-column {
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      flex: 1 1 250px; /* responsive */
+      min-width: 250px;
+    }
+
+    .menu-column h4 {
+      color: #df5b3f;
+      margin-bottom: 15px;
+      font-size: 1.2em;
+    }
+
+    .event-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .event-list li {
+      margin-bottom: 10px;
+    }
+
+    .event-list li a {
+      text-decoration: none;
+      color: #333;
+      transition: color 0.3s;
+    }
+
+    .event-list li a:hover {
+      color: #df5b3f;
+    }
+
+    @media (max-width: 800px) {
+      .menu-container {
+        flex-direction: column;
+        align-items: center;
+      }
+      .menu-column {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Events</h1>
+
+  <!-- Back Button -->
+  <a href="index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Back</a>
+
+  <main class="menu-container">
+    <div class="menu-column">
+      <h4>Buy Tickets</h4>
+      <ul class="event-list">
+        <li><a href="#">Financial Management Smart</a></li>
+        <li><a href="#">Finance & Investment</a></li>
+        <li><a href="#">East Africa Tax Summit</a></li>
+        <li><a href="#">Art After Dark</a></li>
+        <li><a href="#">All the World's a Stage 2</a></li>
+      </ul>
+    </div>
+
+    <div class="menu-column">
+      <h4>All Events</h4>
+      <ul class="event-list">
+        <li><a href="#">Impact in Action Forum</a></li>
+        <li><a href="#">Financial Management Smart</a></li>
+        <li><a href="#">Finance & Investment</a></li>
+        <li><a href="#">East Africa Tax Summit</a></li>
+        <li><a href="#">Audit</a></li>
+      </ul>
+    </div>
+
+    <div class="menu-column">
+      <h4>Featured Events</h4>
+      <ul class="event-list">
+        <li><a href="#">Financial Management Smart</a></li>
+        <li><a href="#">Finance & Investment</a></li>
+        <li><a href="#">East Africa Tax Summit</a></li>
+        <li><a href="#">Art After Dark</a></li>
+        <li><a href="#">All the World's a Stage 2</a></li>
+      </ul>
+    </div>
+  </main>
+
+</body>
+</html>
